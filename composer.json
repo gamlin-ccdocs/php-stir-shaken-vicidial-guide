@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/stir-shaken-vicidial-guide",
+    "description": "STIR/SHAKEN for VICIdial: The Complete 2026 Implementation Guide",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "stir",
+        "shaken",
+        "vicidial",
+        "guide"
+    ],
+    "homepage": "https://vicistack.com/blog/stir-shaken-vicidial-guide/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\StirShakenVicidialGuide\\": "src/"
+        }
+    }
+}
